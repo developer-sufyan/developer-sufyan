@@ -43,6 +43,6 @@
 
 ---
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://raw.githubusercontent.com/developer-sufyan/developer-sufyan/main/github-header-banner-new.png" alt="GitHub Banner"/>
-</p>
+</p> -->
