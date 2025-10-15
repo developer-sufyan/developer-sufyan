@@ -5,7 +5,69 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&width=600&lines=I'm+Computer+Scientist;Full+Stack+Developer;&font=Fira%20Code&center=true&height=45&color=ff3d3d&vCenter=true&size=28" /></a>
 </p>
 
+### 👀 Visitor Count:
+![Visitor Badge](https://komarev.com/ghpvc/?username=developer-sufyan&style=plastic)
+
 ---
+
+### 🚀 Featured Projects:
+<details>
+  <summary>Click to expand</summary>
+  
+  - [Portfolio Website](https://github.com/developer-sufyan/portfolio) - Personal portfolio built with React and Tailwind CSS.
+  - [Blog Platform](https://github.com/developer-sufyan/blog-platform) - A full-stack blog application using Next.js.
+  - [WordPress Custom Theme](https://github.com/developer-sufyan/wp-theme) - Custom theme for WordPress.
+</details>
+
+---
+
+### 🗓️ Timeline & Achievements:
+| Year | Achievement |
+|------|-------------|
+| 2022 | Started web development journey |
+| 2023 | Built first full-stack project |
+| 2024 | Mastered React & Next.js |
+| 2025 | Contributed to open source |
+
+---
+
+### 🎉 Fun Facts:
+- I love solving coding puzzles.
+- I enjoy photography and editing in Lightroom.
+- I can code for hours with coffee and good music.
+
+---
+
+### 💬 Personal Quote:
+> "Code is like humor. When you have to explain it, it’s bad." – Cory House
+
+---
+
+### 🖼️ Custom SVG Banner:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/developer-sufyan/developer-sufyan/main/github-header-banner-new.png" alt="GitHub Banner"/>
+</p>
+
+---
+
+### 📜 Certifications:
+<details>
+  <summary>Show Certifications</summary>
+  
+  - FreeCodeCamp Responsive Web Design
+  - Coursera Full-Stack Web Development
+  - Udemy JavaScript Masterclass
+</details>
+
+---
+
+### 🌟 Testimonials:
+<details>
+  <summary>Read Testimonials</summary>
+  
+  > "Sufyan is a dedicated developer who always delivers quality work!" – Client A
+  > "Great collaborator and problem solver." – Team Lead
+</details>
 
 ### 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sufyan_here5)
