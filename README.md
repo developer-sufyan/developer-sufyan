@@ -1,24 +1,20 @@
-\<!-- Animated Banner -->
+\<!-- ================= ANIMATED BANNER ================= -->
 
 \<p align="center">
-&#x20; \<img src="[https://res.cloudinary.com/superfolio/image/upload/v1620689979/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f63362f33332f63322f63363333633230656465383266306530636564376435373064626533613166332e676966_yjuh2s.gif](https://res.cloudinary.com/superfolio/image/upload/v1620689979/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f63362f33332f63322f63363333633230656465383266306530636564376435373064626533613166332e676966_yjuh2s.gif)" width="100%" />
+&#x20; \<img src="https://res.cloudinary.com/superfolio/image/upload/v1620689979/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f63362f33332f63322f63363333633230656465383266306530636564376435373064626533613166332e676966_yjuh2s.gif(https://res.cloudinary.com/superfolio/image/upload/v1620689979/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f63362f33332f63322f63363333633230656465383266306530636564376435373064626533613166332e676966_yjuh2s.gif)" width="100%" alt="Animated Banner" />
 \</p>
 
 \<h1 align="center">Hi 👋, I'm Mohammad Sufyan\</h1>
 
 \<h3 align="center">Full-Stack Developer | BSCS Student | Exploring Agentic AI\</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Real-World+Applications;Exploring+Agentic+AI;Python+%26+AI+Enthusiast;Always+Learning+Something+New](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Developer;Building+Real-World+Applications;Exploring+Agentic+AI;Python+%26+AI+Enthusiast;Always+Learning+Something+New)" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Real-World+Applications;Exploring+Agentic+AI;Python+%26+AI+Enthusiast;Always+Learning+Something+New](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Developer;Building+Real-World+Applications;Exploring+Agentic+AI;Python+%26+AI+Enthusiast;Always+Learning+Something+New)" alt="Typing SVG" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=developer-sufyan&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=developer-sufyan\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=developer-sufyan&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=developer-sufyan\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
 
 ---
 
-### 🚀 About Me
+## 🚀 About Me
 
 I'm a Computer Science student at **Sindh Madressatul Islam University (SMIU)** and a passionate Full-Stack Developer from Karachi, Pakistan.
 
@@ -37,29 +33,33 @@ I enjoy exploring new technologies, building scalable applications, and turning 
 
 ---
 
-### 🛠️ Languages and Technologies
+## 🛠️ Languages and Technologies
 
-**Programming Languages**
+### Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,html,css](https://skillicons.dev/icons?i=js,ts,python,java,html,css)" alt="Programming Languages" /> \</p>
+
+### Frontend Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap](https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap)" alt="Frontend Technologies" /> \</p>
+
+### Backend Development
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,html,css](https://skillicons.dev/icons?i=js,ts,python,java,html,css)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi](https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi)" alt="Backend Technologies" />
 \</p>
 
-**Frontend Development**
+### Databases
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap](https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgresql](https://skillicons.dev/icons?i=mongodb,mysql,postgresql)" alt="Databases" />
 \</p>
 
-**Backend Development**
+### AI & Agentic Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi](https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi)" /> \</p>
-
-**Databases**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgresql](https://skillicons.dev/icons?i=mongodb,mysql,postgresql)" /> \</p>
-
-**AI & Agentic Development**
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" alt="Python" />
+\</p>
 
 - LangChain
 - LangGraph
@@ -68,61 +68,65 @@ I enjoy exploring new technologies, building scalable applications, and turning 
 - AI Agents
 - Gemini API
 
-**Tools & Platforms**
+### Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel)" alt="Tools and Platforms" /> \</p>
 
 ---
 
-### 💡 Featured Projects
+## 💡 Featured Projects
 
-**🏢 BookMyVenue**
+### 🏢 BookMyVenue
 
 A full-stack venue booking platform with customer, manager, and admin workflows.
 
-`Next.js` `PostgreSQL` `Drizzle ORM` `Better Auth` `Cloudflare R2`
+**Technologies:** Next.js, PostgreSQL, Drizzle ORM, Better Auth, Cloudflare R2
 
-**📊 ValTool**
+### 📊 ValTool
 
 A business valuation platform featuring financial calculations, industry analysis, and AI-powered functionality.
 
-`React` `Tailwind CSS` `Node.js` `REST APIs`
+**Technologies:** React, Tailwind CSS, Node.js, REST APIs
 
-**🤖 AI Job Finder**
+### 🤖 AI Job Finder
 
 An AI-powered job discovery application that analyzes uploaded resumes and searches for relevant job opportunities across multiple platforms.
 
-`Python` `FastAPI` `LangGraph` `LLMs`
+**Technologies:** Python, FastAPI, LangGraph, LLMs
 
 ---
 
-### 📊 GitHub Statistics
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=developer-sufyan\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />
+
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=developer-sufyan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=developer-sufyan\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
 
 \<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=developer-sufyan\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=developer-sufyan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=developer-sufyan\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=developer-sufyan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=developer-sufyan\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
-
-### 🏆 GitHub Trophies
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=developer-sufyan&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=developer-sufyan\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+&#x20; \<img src="[https://streak-stats.demolab.com?user=developer-sufyan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=developer-sufyan\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
 \</p>
 
 ---
 
-### 🤝 Connect With Me
+## 🏆 GitHub Trophies
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/sufyan-abdul-qadir](https://www.linkedin.com/in/sufyan-abdul-qadir)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" />   \</a>   \<a href="[https://github.com/developer-sufyan](https://github.com/developer-sufyan)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="40" />   \</a> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=developer-sufyan&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=developer-sufyan\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies" />
+\</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/sufyan-abdul-qadir](https://www.linkedin.com/in/sufyan-abdul-qadir)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" alt="LinkedIn" />
+&#x20; \</a>
+
+&#x20; \<a href="[https://github.com/developer-sufyan](https://github.com/developer-sufyan)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="40" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
 📧 **Email:** [msufyan9287787@gmail.com](mailto\:msufyan9287787@gmail.com)
 
