@@ -1,49 +1,120 @@
+# 👋 Hey, I'm Mohammad Sufyan!
+
+<h3 align="center">Full-Stack Developer | BSCS Student | Exploring Agentic AI</h3>
+
 <p align="center">
-  <!-- <a href="https://github.com/developer-sufyan">
-   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=1&pause=10000000&color=4E96FF&center=true&repeat=false&width=435&lines=Mohammad+Sufyan" alt="Mohammad Sufyan" /></a> -->
-  <a href="https://github.com/developer-sufyan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&width=600&lines=I'm+Computer+Scientist;Full+Stack+Developer;&font=Fira%20Code&center=true&height=45&color=ff3d3d&vCenter=true&size=28" /></a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Real-World+Applications;Exploring+Agentic+AI;Learning+%26+Growing+Every+Day" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-### 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sufyan_here5)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sufyan-abdul-qadir)
+### 🚀 About Me
+
+I'm a Computer Science student at **Sindh Madressatul Islam University (SMIU)** and a passionate Full-Stack Developer from Karachi, Pakistan.
+
+Currently, I'm working as a Full-Stack Developer at **Easyway Agencies**, where I focus on building practical web applications and solving real-world problems through technology.
+
+I enjoy turning ideas into functional products, exploring new technologies, and continuously improving my engineering skills.
+
+- 🎓 Pursuing BS Computer Science @ SMIU
+- 💻 Full-Stack Developer @ Easyway Agencies
+- 🌱 Currently exploring **Agentic AI, LangChain & LangGraph**
+- 🐍 Working with Python, FastAPI and AI-powered applications
+- ⚡ Interested in AI Engineering, Software Development & Cybersecurity
+- 🎯 Focused on writing better code and building scalable applications
+- 📍 Karachi, Pakistan
 
 ---
 
-### 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next.js-000?style=plastic&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=plastic&logo=tailwind-css&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase)
-![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=plastic&logo=github&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7)
-![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
+### 🛠️ Tech Stack & Tools
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css" />
+</p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
+</p>
+
+**AI & Automation**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+- LangChain
+- LangGraph
+- RAG
+- LLM Integration
+- AI Agents
+- Gemini API
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel" />
+</p>
 
 ---
 
-### 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=developer-sufyan&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=developer-sufyan&theme=github_dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=developer-sufyan&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+### 💡 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| **BookMyVenue** | A venue booking platform with customer, manager and admin workflows. | Next.js, PostgreSQL, Drizzle |
+| **ValTool** | A business valuation platform with financial calculations and AI-powered features. | React, Tailwind, Node.js |
+| **AI Job Finder** | An AI-powered application that analyzes resumes and discovers relevant job opportunities. | Python, FastAPI, LangGraph |
 
 ---
 
-<!-- <p align="center">
-  <img src="https://raw.githubusercontent.com/developer-sufyan/developer-sufyan/main/github-header-banner-new.png" alt="GitHub Banner"/>
-</p> -->
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 🤝 Let's Connect!
+
+<p align="left">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+  </a>
+  <a href="YOUR_GITHUB_URL">
+    <img src="https://skillicons.dev/icons?i=github" width="40" />
+  </a>
+</p>
+
+📧 Email: YOUR_EMAIL
+
+---
+
+<p align="center">
+  <b>Building. Learning. Experimenting. Evolving. 🚀</b>
+</p>
