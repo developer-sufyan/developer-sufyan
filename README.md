@@ -90,12 +90,12 @@ I enjoy turning ideas into functional products, exploring new technologies, and 
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=https://github.com/developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=https://github.com/developer-sufyan&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=https://github.com/developer-sufyan&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -106,6 +106,7 @@ I enjoy turning ideas into functional products, exploring new technologies, and 
   <a href="www.linkedin.com/in/sufyan-abdul-qadir">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
   </a>
+
   <a href="https://github.com/developer-sufyan">
     <img src="https://skillicons.dev/icons?i=github" width="40" />
   </a>
