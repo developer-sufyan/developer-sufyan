@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=https://github.com/developer-sufyan&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
@@ -103,15 +103,15 @@ I enjoy turning ideas into functional products, exploring new technologies, and 
 ### 🤝 Let's Connect!
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="www.linkedin.com/in/sufyan-abdul-qadir">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
   </a>
-  <a href="YOUR_GITHUB_URL">
+  <a href="https://github.com/developer-sufyan">
     <img src="https://skillicons.dev/icons?i=github" width="40" />
   </a>
 </p>
 
-📧 Email: YOUR_EMAIL
+📧 Email: msufyan9287787@gmail.com
 
 ---
 
