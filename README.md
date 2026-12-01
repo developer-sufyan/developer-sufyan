@@ -1,116 +1,116 @@
+
+![Animated Banner](https://res.cloudinary.com/superfolio/image/upload/v1620689979/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f63362f33332f63322f63363333633230656465383266306530636564376435373064626533613166332e676966_yjuh2s.gif)
+
 # 👋 Hey, I'm Mohammad Sufyan!
 
-\<h3 align="center">Full-Stack Developer | BSCS Student | Exploring Agentic AI\</h3>
+### Full-Stack Developer | BSCS Student | Exploring Agentic AI
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Real-World+Applications;Exploring+Agentic+AI;Learning+%26+Growing+Every+Day](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Developer;Building+Real-World+Applications;Exploring+Agentic+AI;Learning+%26+Growing+Every+Day)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Real-World+Applications;Exploring+Agentic+AI;Python+%26+AI+Enthusiast;Always+Learning+Something+New)
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=developer-sufyan&label=Profile%20Views&color=0e75b6&style=flat)
 
 ---
 
-### 🚀 About Me
+## 🚀 About Me
 
 I'm a Computer Science student at **Sindh Madressatul Islam University (SMIU)** and a passionate Full-Stack Developer from Karachi, Pakistan.
 
-Currently, I'm working as a Full-Stack Developer at **Easyway Agencies**, where I focus on building practical web applications and solving real-world problems through technology.
+Currently working as a **Full-Stack Developer at Easyway Agencies**, building practical web applications and solving real-world problems through technology.
 
-I enjoy turning ideas into functional products, exploring new technologies, and continuously improving my engineering skills.
+I enjoy turning ideas into functional products, exploring emerging technologies, and continuously improving my engineering skills.
 
-- 🎓 Pursuing BS Computer Science @ SMIU
+- 🎓 BS Computer Science Student @ SMIU
 - 💻 Full-Stack Developer @ Easyway Agencies
 - 🌱 Currently exploring **Agentic AI, LangChain & LangGraph**
-- 🐍 Working with Python, FastAPI and AI-powered applications
-- ⚡ Interested in AI Engineering, Software Development & Cybersecurity
-- 🎯 Focused on writing better code and building scalable applications
+- 🐍 Building AI-powered applications with Python & FastAPI
+- 🤖 Interested in AI Agents, RAG & LLM Applications
+- 🔐 Exploring Cybersecurity & Cloud Technologies
+- 🎯 Focused on Software Engineering and continuous learning
 - 📍 Karachi, Pakistan
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
-**Languages**
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,html,css](https://skillicons.dev/icons?i=js,ts,python,java,html,css)" />
-\</p>
+![My Skills](https://skillicons.dev/icons?i=js,ts,python,java,html,css)
 
 **Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap](https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap)
 
 **Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi](https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,express,laravel,fastapi)
 
 **Databases**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgresql](https://skillicons.dev/icons?i=mongodb,mysql,postgresql)" />
-\</p>
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgresql)
 
-**AI & Automation**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
-\</p>
+**AI & Agentic Development**
 
 - LangChain
 - LangGraph
-- RAG
-- LLM Integration
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
 - AI Agents
 - Gemini API
 
 **Tools & Platforms**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel)
 
 ---
 
-### 💡 Featured Projects
+## 💡 Featured Projects
 
-| Project           | Description                                                                               | Technologies                 |
-| ----------------- | ----------------------------------------------------------------------------------------- | ---------------------------- |
-| **BookMyVenue**   | A venue booking platform with customer, manager and admin workflows.                      | Next.js, PostgreSQL, Drizzle |
-| **ValTool**       | A business valuation platform with financial calculations and AI-powered features.        | React, Tailwind, Node.js     |
-| **AI Job Finder** | An AI-powered application that analyzes resumes and discovers relevant job opportunities. | Python, FastAPI, LangGraph   |
+### 🏢 BookMyVenue
 
----
+A full-stack venue booking platform with customer, manager, and admin workflows.
 
-### 📊 GitHub Statistics
+**Tech Stack:** Next.js, PostgreSQL, Drizzle ORM, Better Auth, Cloudflare R2
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+### 📊 ValTool
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+A business valuation platform featuring financial calculations, industry analysis, and AI-powered functionality.
 
----
+**Tech Stack:** React, Tailwind CSS, Node.js, REST APIs
 
-### 🤝 Let's Connect!
+### 🤖 AI Job Finder
 
-\<p align="left">
-&#x20; \<a href="www.linkedin.com/in/sufyan-abdul-qadir">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" />
-&#x20; \</a>
-&#x20; \<a href="https://github.com/developer-sufyan">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="40" />
-&#x20; \</a>
-\</p>
+An AI-powered job discovery application that analyzes uploaded resumes and searches for relevant job opportunities across multiple platforms.
 
-📧 Email: msuyfan9287787@gmail.com
+**Tech Stack:** Python, FastAPI, LangGraph, LLMs
 
 ---
 
-\<p align="center">
-&#x20; \<b>Building. Learning. Experimenting. Evolving. 🚀\</b>
-\</p>
+## 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=developer-sufyan&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=developer-sufyan&theme=tokyonight&hide_border=true)
+
+---
+
+## 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=developer-sufyan&theme=tokyonight&no-frame=true&row=1&column=6)
+
+---
+
+## 🤝 Let's Connect!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sufyan-abdul-qadir)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/developer-sufyan)
+
+📧 **Email:** [msufyan9287787@gmail.com](mailto:msufyan9287787@gmail.com)
+
+---
+
+### 💭 My Philosophy
+
+**Building. Learning. Experimenting. Evolving. 🚀**
