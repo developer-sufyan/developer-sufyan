@@ -48,20 +48,21 @@ I enjoy turning ideas into functional products, exploring emerging technologies,
 
 ![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgresql)
 
-**AI & Agentic Development**
-
-- LangChain
-- LangGraph
-- Retrieval-Augmented Generation (RAG)
-- Large Language Models (LLMs)
-- AI Agents
-- Gemini API
 
 **Tools & Platforms**
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,vercel)
 
 ---
+**AI & Agentic Development**
+
+
+![LangChain](https://img.shields.io/badge/LangChain-1a1b26?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1a1b26?style=for-the-badge&logo=langgraph&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-1a1b26?style=for-the-badge&logo=databricks&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-1a1b26?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![AI Agents](https://img.shields.io/badge/AI_Agents-1a1b26?style=for-the-badge&logo=robotframework&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-1a1b26?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 
 ## 💡 Featured Projects
 
