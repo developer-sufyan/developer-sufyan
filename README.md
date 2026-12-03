@@ -64,6 +64,8 @@ I enjoy turning ideas into functional products, exploring emerging technologies,
 ![AI Agents](https://img.shields.io/badge/AI_Agents-1a1b26?style=for-the-badge&logo=robotframework&logoColor=white)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-1a1b26?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 
+---
+
 ## 💡 Featured Projects
 
 ### 🏢 BookMyVenue
@@ -94,6 +96,13 @@ An AI-powered job discovery application that analyzes uploaded resumes and searc
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=developer-sufyan&theme=tokyonight&hide_border=true)
 
+---
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=developer-sufyan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p><p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=developer-sufyan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 ---
 
 
