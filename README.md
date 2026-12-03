@@ -87,19 +87,15 @@ An AI-powered job discovery application that analyzes uploaded resumes and searc
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=developer-sufyan&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=developer-sufyan&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=developer-sufyan&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy-liard-delta.vercel.app/?username=developer-sufyan&theme=tokyonight&no-frame=true&row=1&column=6)
-
----
 
 ## 🤝 Let's Connect!
 
