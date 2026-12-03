@@ -97,7 +97,7 @@ An AI-powered job discovery application that analyzes uploaded resumes and searc
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=developer-sufyan&theme=tokyonight&no-frame=true&row=1&column=6)
+![GitHub Trophies](https://github-profile-trophy-liard-delta.vercel.app/?username=developer-sufyan&theme=tokyonight&no-frame=true&row=1&column=6)
 
 ---
 
