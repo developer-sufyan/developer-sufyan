@@ -90,12 +90,6 @@ An AI-powered job discovery application that analyzes uploaded resumes and searc
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=developer-sufyan&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=developer-sufyan&theme=tokyonight&hide_border=true)
-
 ---
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=developer-sufyan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
@@ -103,6 +97,7 @@ An AI-powered job discovery application that analyzes uploaded resumes and searc
 </p><p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=developer-sufyan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
 ---
 
 
